@@ -1,0 +1,193 @@
+complaint_type,agency
+APPLIANCE,HPD
+Abandoned Bike,DSNY
+Abandoned Vehicle,NYPD
+Air Quality,DEP
+Animal in a Park,DPR
+Animal-Abuse,NYPD
+Asbestos,DEP
+Asbestos,DOHMH
+BEST/Site Safety,DOB
+Beach/Pool/Sauna Complaint,DOHMH
+Bench,DOT
+Bike Rack,DOT
+Bike/Roller/Skate,NYPD
+Blocked Driveway,NYPD
+Boilers,DOB
+Bridge Condition,DOT
+Broken Parking Meter,DOT
+Building Drinking Water Tank,DOHMH
+Building/Use,DOB
+Bus Stop Shelter Complaint,DOT
+Bus Stop Shelter Placement,DOT
+Cannabis Retailer,OOS
+Commercial Disposal Complaint,DSNY
+Consumer Complaint,DCWP
+Cranes and Derricks,DOB
+Curb Condition,DOT
+Curb Condition,NYC311-PRD
+DOOR/WINDOW,HPD
+Damaged Tree,DPR
+Day Care,DOHMH
+Dead Animal,DSNY
+Dead/Dying Tree,DPR
+Derelict Vehicles,DSNY
+Dirty Condition,DSNY
+Disorderly Youth,NYPD
+Drinking,NYPD
+Drug Activity,NYPD
+Dumpster Complaint,DSNY
+E-Scooter,DOT
+ELECTRIC,HPD
+ELEVATOR,HPD
+Electrical,DOB
+Elevator,DOB
+Emergency Response Team (ERT),DOB
+Encampment,DHS
+Encampment,NYPD
+FLOORING/STAIRS,HPD
+Food Establishment,DOHMH
+Food Poisoning,DOHMH
+For Hire Vehicle Complaint,TLC
+For Hire Vehicle Report,TLC
+GENERAL,HPD
+General Construction/Plumbing,DOB
+Graffiti,DSNY
+Graffiti,NYPD
+Green Taxi Complaint,TLC
+HEAT/HOT WATER,HPD
+Hazardous Materials,DEP
+Highway Condition,DOT
+Highway Condition,DSNY
+Highway Sign - Damaged,DOT
+Homeless Person Assistance,DHS
+Illegal Animal Kept as Pet,DOHMH
+Illegal Dumping,DSNY
+Illegal Fireworks,NYPD
+Illegal Parking,NYPD
+Illegal Posting,DSNY
+Illegal Tree Damage,DPR
+Indoor Air Quality,DOHMH
+Indoor Sewage,DOHMH
+Industrial Waste,DEP
+Investigations and Discipline (IAD),DOB
+Lead,DEP
+LinkNYC,OTI
+Litter Basket Complaint,DSNY
+Litter Basket Request,DSNY
+Lost Property,TLC
+Lot Condition,DSNY
+Maintenance or Facility,DPR
+Mobile Food Vendor,DOHMH
+Mold,DOHMH
+New Tree Request,DPR
+Noise,DEP
+Noise - Commercial,NYPD
+Noise - House of Worship,NYPD
+Noise - Park,NYPD
+Noise - Residential,NYPD
+Noise - Street/Sidewalk,NYPD
+Noise - Vehicle,NYPD
+Non-Emergency Police Matter,NYPD
+Non-Residential Heat,DOHMH
+OUTSIDE BUILDING,HPD
+Obstruction,DSNY
+Outdoor Dining,DOT
+Overgrown Tree/Branches,DPR
+PAINT/PLASTER,HPD
+PLUMBING,HPD
+Panhandling,NYPD
+Pet Sale,DOHMH
+Plumbing,DOB
+Posting Advertisement,NYPD
+Public Toilet,DOT
+Real Time Enforcement,DOB
+Residential Disposal Complaint,DSNY
+Rodent,DOHMH
+Root/Sewer/Sidewalk Condition,DPR
+SAFETY,HPD
+Sanitation Worker or Vehicle Complaint,DSNY
+Scaffold Safety,DOB
+School Maintenance,DOE
+Sewer,DEP
+Sewer Maintenance,DEP
+Sidewalk Condition,DOT
+Sidewalk Condition,NYC311-PRD
+Smoking or Vaping,DOHMH
+Snow or Ice,DSNY
+Special Projects Inspection Team (SPIT),DOB
+Street Condition,DOT
+Street Condition,NYC311-PRD
+Street Light Condition,DOT
+Street Sign - Damaged,DOT
+Street Sign - Damaged,NYC311-PRD
+Street Sign - Dangling,DOT
+Street Sign - Missing,DOT
+Street Sweeping Complaint,DSNY
+Taxi Complaint,TLC
+Taxi Licensee Complaint,TLC
+Taxi Report,TLC
+Traffic,NYPD
+Traffic Signal Condition,DOT
+UNSANITARY CONDITION,HPD
+Unleashed Dog,DOHMH
+Unsanitary Animal Pvt Property,DOHMH
+Unsanitary Pigeon Condition,DOHMH
+Urinating in Public,NYPD
+Vendor Enforcement,DSNY
+Violation of Park Rules,DPR
+WATER LEAK,HPD
+Water Conservation,DEP
+Water Maintenance,DEP
+Water Quality,DEP
+Water System,DEP
+Wood Pile Remaining,DPR
+Animal Facility - No Permit,DOHMH
+DEP Highway Condition,DOT
+Drinking Water,DOHMH
+Highway Sign - Dangling,DOT
+Highway Sign - Missing,DOT
+Illegal Animal Sold,DOHMH
+Missed Collection,DSNY
+Poison Ivy,DOHMH
+Recycling Basket Complaint,DSNY
+Taxi Compliment,TLC
+Unsanitary Animal Facility,DOHMH
+Uprooted Stump,DPR
+AHV Inspection Unit,DOB
+Cooling Tower,DOHMH
+Dept of Investigations,DOB
+Plant,DEP
+Tattooing,DOHMH
+Wayfinding,DOT
+X-Ray Machine/Equipment,DOHMH
+Building Marshal's Office,DOB
+DEP Street Condition,DOT
+DEP Street Condition,NYC311-PRD
+Borough Office,DOB
+Institution Disposal Complaint,DSNY
+Window Guard,DOHMH
+Hazardous Material,DEP
+Radioactive Material,DOHMH
+Special Natural Area District (SNAD),DOB
+Lifeguard,DOHMH
+FHV Licensee Complaint,TLC
+Special Operations,DOB
+Oil or Gas Spill,DSNY
+Squeegee,NYPD
+Mosquitoes,DOHMH
+Standing Water,DOHMH
+Leaning Bar,DOT
+Construction Safety Enforcement,DOB
+Harboring Bees/Wasps,DOHMH
+Public Payphone Complaint,OTI
+DSNY Internal,DSNY
+DEP Sidewalk Condition,DOT
+Building Condition,DOT
+Building Marshals office,DOB
+Transfer Station Complaint,DSNY
+Green Infrastructure,DEP
+Tunnel Condition,DOT
+Calorie Labeling,DOHMH
+Tanning,DOHMH
+Waste Water Treatment Plant,DEP

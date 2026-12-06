@@ -1,0 +1,6 @@
+"flag","n_flagged","percent_raw"
+"Missing or unparsable created_date",0,0
+"Missing or unparsable closed_date",176919,5.2980784923809
+"Invalid or missing borough",3660,0.109603645069857
+"Negative closure time",1228,0.036774119165515
+"Rows belonging to duplicated unique_key values",4,0.000119785404447932

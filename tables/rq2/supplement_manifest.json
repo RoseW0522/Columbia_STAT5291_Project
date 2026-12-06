@@ -1,0 +1,1186 @@
+{
+  "contents": [
+    {
+      "path": "rq2.py",
+      "bytes": 11997,
+      "sha256": "a3513913104d22019ca6e4cdb753c2093f4e085c7faacfc6e23e4253aca8f6b5"
+    },
+    {
+      "path": "requirements_rq2.txt",
+      "bytes": 60,
+      "sha256": "d0066322d3ef6a963dfc3d2534ab36e16274c51b251f0aa9d5e6e4cdfab4504c"
+    },
+    {
+      "path": "README_RQ2.md",
+      "bytes": 7610,
+      "sha256": "8f7a64d94c144561aa919890a91fa67e23e6d467458435698c7ab63a1594544f"
+    },
+    {
+      "path": "_rq2/fit_sequential.py",
+      "bytes": 8604,
+      "sha256": "17b65322000a3732022c929519a6ad2e47f8238778b6887938a092bc477438e8"
+    },
+    {
+      "path": "_rq2/prepare_data.py",
+      "bytes": 12693,
+      "sha256": "e4d8a8afb3b4a7b54fd880a95c4ee193352cc949abb27fd613b3e8f4eddb29df"
+    },
+    {
+      "path": "_rq2/run_analysis.py",
+      "bytes": 22404,
+      "sha256": "f3b54c4822dc750724282aa2a891657dfab6b117f3b308b12ce4682357e5ccf1"
+    },
+    {
+      "path": "tables/rq2/borough_effects_all_models.csv",
+      "bytes": 17795,
+      "sha256": "f950f39a601512631c92eea658c7af6db96050145bb2144e6534a04b5cacda15"
+    },
+    {
+      "path": "tables/rq2/calendar_cluster_labels.csv",
+      "bytes": 4486,
+      "sha256": "148e244ca34644f47015e826bf22bb198c169e12c96c2cdb3b39dcfb0f6945dc"
+    },
+    {
+      "path": "tables/rq2/common_sample_comparison.csv",
+      "bytes": 3054,
+      "sha256": "3d2faf384e242ec329f6221fd23d84159bbd91260913137057cf27d9e82ec5fc"
+    },
+    {
+      "path": "tables/rq2/diagnostic_summary.csv",
+      "bytes": 1737,
+      "sha256": "5ed7f232ed210ae91926648702530a9c86b86f05977745ecc3d36b3c7a6f9856"
+    },
+    {
+      "path": "tables/rq2/final_borough_contrasts.csv",
+      "bytes": 4452,
+      "sha256": "8ddca8306bd1e544f11767f07120087d1b02afcd15245916262fb360b4d9da7e"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_calibration.csv",
+      "bytes": 1325,
+      "sha256": "2b0a2198bd3d109f944210601decc2b4ec577e7f6674fa50e7e0d6710ba06968"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_coefficients.csv",
+      "bytes": 65284,
+      "sha256": "2802dd6c1a1a567639f80a30ee53ed5cd4a5525e1897801d0cc5dffe7c72f658"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_day_cluster_covariance.csv",
+      "bytes": 1045520,
+      "sha256": "d9a318e91397d2629c51db37d7b60a785ee0eb223c7ddaf26b3bf1491da44f56"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_design.csv",
+      "bytes": 6664,
+      "sha256": "cd9e32b970a7360ecdbdfaddd2f2709e51f91e097c68af13577c4eda86cfd375"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_influence_groups.csv",
+      "bytes": 4294,
+      "sha256": "1a0a7cdeafdd0a2e53ec18846f0195933f3eeaaf5eefcd0eea4017aec3f785f7"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_iterations.csv",
+      "bytes": 522,
+      "sha256": "e82ad44d8298cb44c04ec4889325a38f170dd323fc80c18e96e90550ba05365e"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_robust_covariance.csv",
+      "bytes": 1046163,
+      "sha256": "899516c05e11ee1ba0122a4bc1f91b0807ddda14165427151667eaa8424ace9d"
+    },
+    {
+      "path": "tables/rq2/gamma_adjusted_summary.json",
+      "bytes": 1178,
+      "sha256": "cfaabe714a30f56cef3b29278b3b2b589dc43d0dc2ae4da7de5e3b3eb78126ef"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_calibration.csv",
+      "bytes": 1332,
+      "sha256": "1e0c8b4f5fe2b94780f50ee5f1925fe448200681622190d118c2555fe17db98f"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_coefficients.csv",
+      "bytes": 39656,
+      "sha256": "6e9eca5747820b5adc7ef2f97d0338e9889b80fafb0f504eaff468484822b25e"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_design.csv",
+      "bytes": 5449,
+      "sha256": "75d07acfc0ebde999ce92aae6b6c219a16e3b8570080b9291fd84629ff2e0291"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_influence_groups.csv",
+      "bytes": 4260,
+      "sha256": "e0d50b57d4fb114c9179f7573ab4f737e3192b270d1273e5dc37c259cba16416"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_iterations.csv",
+      "bytes": 521,
+      "sha256": "7be40b7fb9ddd96d92566af8e84546a9ee57e2586fb5fdacb81e312f2da09840"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_robust_covariance.csv",
+      "bytes": 739978,
+      "sha256": "51608cc8ea005e731e7c9aa9698e537114b6b2f66816378f6740c376a786a972"
+    },
+    {
+      "path": "tables/rq2/gamma_common_types_adjusted_summary.json",
+      "bytes": 1163,
+      "sha256": "63ac7ee02bc025158461506ac70ae4c2ded8ec20dd5e2f44e315b35f0dd7a378"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_calibration.csv",
+      "bytes": 1336,
+      "sha256": "ed422921a9b23e31dc52f4c4a3e7d5478edcd9620b3183d3e8880278b8ea46f1"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_coefficients.csv",
+      "bytes": 78880,
+      "sha256": "a3645920e68ee011b1dc47d0ed45a313216b4dd53983c7f78a0ed248d1951d6f"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_design.csv",
+      "bytes": 10753,
+      "sha256": "52c9a8e597374a1c4b60c702751829adc8883f191a3d12b38acfacc866ac560d"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_influence_groups.csv",
+      "bytes": 4289,
+      "sha256": "b78afeac438ebad276d6e018b00247f7c75ceb5e7da83d28cde2bc6d679022dd"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_iterations.csv",
+      "bytes": 739,
+      "sha256": "52b5477b307a13c604734c1a4b7d32865df26f3068ed84909742568c5a385cd0"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_redundant_columns.csv",
+      "bytes": 365,
+      "sha256": "7c26411f4dadc76699dfa3d273026e7582b4f60322a44282e2f02e01ed8d1d1d"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_robust_covariance.csv",
+      "bytes": 2860527,
+      "sha256": "02da160bd9b7272935a595b9e68b6c20a7850476ca3570a39a8d4421dc6e5404"
+    },
+    {
+      "path": "tables/rq2/gamma_location_adjusted_summary.json",
+      "bytes": 1159,
+      "sha256": "c985208af5b9862e1c7a410133502b372f90d2a88a7f0fb25de28b1ff4f6e249"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_calibration.csv",
+      "bytes": 1332,
+      "sha256": "c43bb6492b584d2c472da00fd4a08908305b417666c19fc5fd8c84ae51e98cf9"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_coefficients.csv",
+      "bytes": 47027,
+      "sha256": "2783aed98108a725bb9a88715c69b28b9c4e560b270bc258b9c61e92793d4769"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_design.csv",
+      "bytes": 6620,
+      "sha256": "5d3cc1810ba0184f4faa58e71601a605ad6f0e9152fc66df12c6f516aa49a744"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_influence_groups.csv",
+      "bytes": 4340,
+      "sha256": "64a6acaf74cf3045f0c55fbae46b095e44bc7f213af8503a2686105d84726d3f"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_iterations.csv",
+      "bytes": 453,
+      "sha256": "dc783c6c613a9ff7f2c5a8c9ac20b69d5b2deeee1b7634934551decd1542d81b"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_robust_covariance.csv",
+      "bytes": 1026288,
+      "sha256": "06acafb1a0422c965306fc61eb3aa5d48926221f272344b53cbe5da49005c4ed"
+    },
+    {
+      "path": "tables/rq2/gamma_mature_adjusted_summary.json",
+      "bytes": 1148,
+      "sha256": "122e8ef71a0a07077ddd1be5e7d3a57b6f578a586082ed7f0eed35d8feb0f5c5"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_calibration.csv",
+      "bytes": 1336,
+      "sha256": "9d790e80aa3e5d64cbeeb0c457e73e86a15b47498ea269fe33aee4c0fa6745fa"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_coefficients.csv",
+      "bytes": 47476,
+      "sha256": "2d8b5ac1ffab370a639baad0a4613fd06e39797005957b285f305a2347d59a2a"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_design.csv",
+      "bytes": 6664,
+      "sha256": "cd9e32b970a7360ecdbdfaddd2f2709e51f91e097c68af13577c4eda86cfd375"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_influence_groups.csv",
+      "bytes": 4300,
+      "sha256": "13938d3e7c83782dd5a840604e1571fa42fd00f4a70304cf52ec2ab1f0430ca3"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_iterations.csv",
+      "bytes": 517,
+      "sha256": "802a545cc0affaaa7435adcb283e898fcbd6ae00806fb8184fc04fe425083a54"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_robust_covariance.csv",
+      "bytes": 1046081,
+      "sha256": "9e9bdd7f4deaa5150e30f15c1abfc601408447df52344f22cb091fba17d975a0"
+    },
+    {
+      "path": "tables/rq2/gamma_reference_adjusted_summary.json",
+      "bytes": 1154,
+      "sha256": "47d88260ac8b461b4eea205151d49e7f46239d5475987f0c6ae8a5ee4df1e7d1"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_calibration.csv",
+      "bytes": 1330,
+      "sha256": "889e36a0b5b3157d9beb24eeaec4b4db69f60b23e43e9eeaa826c4bee16b103c"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_coefficients.csv",
+      "bytes": 47234,
+      "sha256": "5c346d405099d07674f6d44d0f54f0ee861d914df9e3273b355b0f28e0e846bf"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_design.csv",
+      "bytes": 6626,
+      "sha256": "79729c1344e6bebfd5eb15af1fe3f54d61f9b537de886dafcc8fadbc0bf31b0c"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_influence_groups.csv",
+      "bytes": 4283,
+      "sha256": "41db0706db3d26d279c44df58cd44004688a3f08ee38b60ea598243cd00fb337"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_iterations.csv",
+      "bytes": 522,
+      "sha256": "f688eba609fa00cad6f9aaeb8076555d9622f4854d3823e865aececd63bf3923"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_robust_covariance.csv",
+      "bytes": 1036300,
+      "sha256": "28f034ef6f62709ee69bc3d0994e6a96ec6ead3d6c1abf6fc07587108c9bef34"
+    },
+    {
+      "path": "tables/rq2/gamma_strict_adjusted_summary.json",
+      "bytes": 1151,
+      "sha256": "d9e728cb6a0d5f9d2f804de975913d0d618923cd17de57e4b8f35cb9d9b3c291"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_calibration.csv",
+      "bytes": 1328,
+      "sha256": "f3ff43560871cdeb6548a1344552d389462a709fab66c3b78d1b2d02e8c097ca"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_coefficients.csv",
+      "bytes": 47326,
+      "sha256": "2a3112cfa907178e51bc50bc853b13d8f3d50c3ad4b50ee672c2237163ec14aa"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_design.csv",
+      "bytes": 6626,
+      "sha256": "7f037b8d43f7f07742eb5515427fd9d5ccca9c784d15bf022cd49cc7f84e04ef"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_influence_groups.csv",
+      "bytes": 4264,
+      "sha256": "3ac6569e54890725203daa9f6978055e2b082ada7990ae664c3214a730dde8be"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_iterations.csv",
+      "bytes": 452,
+      "sha256": "8621b5c3f84dc46207af37c4d8ed9eeb800f66cf9fcc3456a6c92d99b5b07701"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_robust_covariance.csv",
+      "bytes": 1036167,
+      "sha256": "5a41fc404ba713b1b6e670c0f5c75998e41bb38205a1b8c4d0d7042d028d2632"
+    },
+    {
+      "path": "tables/rq2/gamma_tail995_adjusted_summary.json",
+      "bytes": 1140,
+      "sha256": "b1c208ff6a52e75d0aac60326f08edb3da5638111bd88d5bb70ef0aaca0f50fc"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_calibration.csv",
+      "bytes": 1316,
+      "sha256": "e9a85178dc7a2afdb6763843f5e592d8d468f891c7cd41715ecc19cbee2e54a8"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_coefficients.csv",
+      "bytes": 1164,
+      "sha256": "d6adfce10d819e78c1930ab3ea7fbd1475e4eaa0047e698fa7ff0044adc720b5"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_design.csv",
+      "bytes": 87,
+      "sha256": "9b29466094bacf6318a192aa8c2fbaf3bd925b0689f4f1aae16acedd8bd1be1b"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_influence_groups.csv",
+      "bytes": 4563,
+      "sha256": "6e9492da58905d2259759616bbcd6e0211ec92a164555142210077aa1c5aec2f"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_iterations.csv",
+      "bytes": 447,
+      "sha256": "ec98e2806a58f36fd164eeb559e3686af89b8262bb400e1bbe0d7d39df032abd"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_robust_covariance.csv",
+      "bytes": 751,
+      "sha256": "2452857dc8cf13ed7e852cbf98582ee6c07ca49f6341c5ac33c08a8094b73923"
+    },
+    {
+      "path": "tables/rq2/gamma_unadjusted_summary.json",
+      "bytes": 1146,
+      "sha256": "578fa579f4a627bf813f8d795d6765f285b96b84e9e002f2dfec00127e6bd326"
+    },
+    {
+      "path": "tables/rq2/inference_comparison.csv",
+      "bytes": 4452,
+      "sha256": "8ddca8306bd1e544f11767f07120087d1b02afcd15245916262fb360b4d9da7e"
+    },
+    {
+      "path": "tables/rq2/model_fit_sequence.csv",
+      "bytes": 2476,
+      "sha256": "172c2c2bfe7dfd2af14e5182f517af6bfbfbc3d37556f3988df62d4910e16670"
+    },
+    {
+      "path": "tables/rq2/model_plan.csv",
+      "bytes": 822,
+      "sha256": "25bd92c43b013a5a098bf912caff5e2766a64c0638178d887ec68cd1c1066520"
+    },
+    {
+      "path": "tables/rq2/model_plan.json",
+      "bytes": 3143,
+      "sha256": "a3e68316c4ab5a5222589a0dd94444f09906b79f3431cf33cdfc5bbc651a874b"
+    },
+    {
+      "path": "tables/rq2/model_summaries.csv",
+      "bytes": 7029,
+      "sha256": "dfdbf4e203841c9a1f24be627d72390bdc1a5db3761836f9febf71703dec3b4c"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_calibration.csv",
+      "bytes": 1330,
+      "sha256": "036dc1a88d63e31fc013461d52c1acfcfe0213eb371e3b0bb6109ca7f80af079"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_coefficients.csv",
+      "bytes": 52632,
+      "sha256": "cd2a14467df0666d6f0623498d34cd7c3a9ed43b725be1ce81d8f1d79cc32d87"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_day_cluster_covariance.csv",
+      "bytes": 984642,
+      "sha256": "7f146e379d07d45644b13aa57027c978b45c7d8f75984fc28b43ac42a5d63103"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_design.csv",
+      "bytes": 6695,
+      "sha256": "52e9be1512d3f34f415d3ff38aba13f5d36b6ba31da546bc428d83e6d1282067"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_influence_groups.csv",
+      "bytes": 4129,
+      "sha256": "62f06f0f83bc3f145794ee2c0033c574aead20b7e800af845d961aaa536468e2"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_robust_covariance.csv",
+      "bytes": 1048382,
+      "sha256": "f7618d0c0009fbf9459b625103763f19611a75746bfc1143abe1e765aac686e3"
+    },
+    {
+      "path": "tables/rq2/ols_adjusted_summary.json",
+      "bytes": 1026,
+      "sha256": "1be4415d8d0dcb786767526b91140d937ae6725b816134947b0ffa2438dde7cf"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_calibration.csv",
+      "bytes": 1328,
+      "sha256": "8c8f1a7b856854732c013685ffe58a044a87eb26648a2163f47b310c337e1a1a"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_coefficients.csv",
+      "bytes": 29053,
+      "sha256": "e640f54d3f877a56bd978e86f540e06b4a5577c4a71a3756df7ab6c450630117"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_design.csv",
+      "bytes": 5449,
+      "sha256": "75d07acfc0ebde999ce92aae6b6c219a16e3b8570080b9291fd84629ff2e0291"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_influence_groups.csv",
+      "bytes": 4232,
+      "sha256": "b7b40dfedf819056104f06a616a9703b3405812aa7bf649c5e0ccb66c4fd4891"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_robust_covariance.csv",
+      "bytes": 736175,
+      "sha256": "e62f72ab6e139b473ad9eb5f48eda20ea7dfb5c44066c5778da2160bfd3338a9"
+    },
+    {
+      "path": "tables/rq2/ols_common_types_adjusted_summary.json",
+      "bytes": 1019,
+      "sha256": "953dac7b70880dc570c4503757393239e2e7c76c8b0aac4b280c61b2e8fbfd2a"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_calibration.csv",
+      "bytes": 1330,
+      "sha256": "f486bb0d5fb9f7aef9fe88745041f30f494e0f902c1128ad16518b8c6f25ca76"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_coefficients.csv",
+      "bytes": 34738,
+      "sha256": "b899c07a2d8cd91ff96f0eb06f893e4e4022d1bbc338a93af561a26b40afff3e"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_design.csv",
+      "bytes": 6651,
+      "sha256": "af0d29c0375828bdf3472799f23c6b043a6564944da30defa4172837566c37a3"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_influence_groups.csv",
+      "bytes": 4134,
+      "sha256": "a60838b88fb2f27c2a4e9f45236049c1d486e8cc9fc5d63a683873cfca498e3f"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_robust_covariance.csv",
+      "bytes": 1027494,
+      "sha256": "ddcc06b3b0028d6cff1375fd05c3880dcd5e3d45300fbd6c8f90dbd34d1aaa6c"
+    },
+    {
+      "path": "tables/rq2/ols_mature_adjusted_summary.json",
+      "bytes": 1003,
+      "sha256": "97c793d61602ccf9335ecc7bb8539ca2cbfb4e858600d5b1d6224ec6b3ac297a"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_calibration.csv",
+      "bytes": 1323,
+      "sha256": "033bd2e035cfded88eb554c7af5c961a58a6a8aa1f3ab60c65615f6eebde7551"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_coefficients.csv",
+      "bytes": 52390,
+      "sha256": "8b73c6881e630bbefb6d5e5caef8ce35881e19cb00ad81d4194ecae5beecdebb"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_day_cluster_covariance.csv",
+      "bytes": 975689,
+      "sha256": "17cb98fe26dea27e110f523998c07a28f13b5de956159ea910880ebafed0d1ec"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_design.csv",
+      "bytes": 6664,
+      "sha256": "cd9e32b970a7360ecdbdfaddd2f2709e51f91e097c68af13577c4eda86cfd375"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_influence_groups.csv",
+      "bytes": 4128,
+      "sha256": "742b280ded38bf66938a6e7ee1e7353ac08fea928eff3c4f292983d706ec3b15"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_robust_covariance.csv",
+      "bytes": 1038381,
+      "sha256": "5921e62eb5b54b1ce37c2e6b0589ecb3002e3be403cfedd85a524adf8199ab73"
+    },
+    {
+      "path": "tables/rq2/ols_positive_adjusted_summary.json",
+      "bytes": 1030,
+      "sha256": "e497813780ca0b86710867cada7ed94bcf9fcab1de7863f091568633e99d8792"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_calibration.csv",
+      "bytes": 1311,
+      "sha256": "29045314df09c678426539a32f23cf602ae3f9a0d0946023ae84ca7ac436109b"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_coefficients.csv",
+      "bytes": 816,
+      "sha256": "f0aec6a70e3fc6d5f1d7ecad23b116023044d00ff34e2d879fc9b1671681c2d3"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_design.csv",
+      "bytes": 87,
+      "sha256": "9b29466094bacf6318a192aa8c2fbaf3bd925b0689f4f1aae16acedd8bd1be1b"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_influence_groups.csv",
+      "bytes": 4612,
+      "sha256": "9485edbd4aae0c7d8159bd9d53899b69f7234605fc2addd4ff2cfef862977302"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_robust_covariance.csv",
+      "bytes": 747,
+      "sha256": "143dc494d55338413f1f4b9329ea52494bb49bc304af077ca65ab89de1d1c9a3"
+    },
+    {
+      "path": "tables/rq2/ols_positive_unadjusted_summary.json",
+      "bytes": 1005,
+      "sha256": "02ba70479815bebb1d192e1dd8d76c6bfae685260dde330c77448695b9c005fe"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_calibration.csv",
+      "bytes": 1330,
+      "sha256": "e6bbeba1f1882e0457ae0a1f71e24298577ceccd8c0debcdfd6a9cf91dbd9ebf"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_coefficients.csv",
+      "bytes": 35056,
+      "sha256": "4e636f7499f14b19a62494ec4a7df26c942bf1b8cadff6cda1c256c3725b8176"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_design.csv",
+      "bytes": 6695,
+      "sha256": "52e9be1512d3f34f415d3ff38aba13f5d36b6ba31da546bc428d83e6d1282067"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_influence_groups.csv",
+      "bytes": 4134,
+      "sha256": "9fb7a867e14f79fcdcebc7c20a53918ac21ec36eb72c559eb26f0e0f4df039d2"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_robust_covariance.csv",
+      "bytes": 1048276,
+      "sha256": "54467e98124df350c879eacc06a0e97f0837c19d6ddfebcfce0dfd8128e228ec"
+    },
+    {
+      "path": "tables/rq2/ols_reference_adjusted_summary.json",
+      "bytes": 1008,
+      "sha256": "85717d9aba18cab1499435c0a28fd4afe11831482cf50d87fa8bcf8a1832d106"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_calibration.csv",
+      "bytes": 1331,
+      "sha256": "3ab01d4c2a1ce63f20c0e16ddba0576ad88222e8f30f9e8194aac1ecaacb3f3a"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_coefficients.csv",
+      "bytes": 34868,
+      "sha256": "221882a2c37be6d3f640e3570ecc2cb7c2b2bfe8c37374184c7eb9cfeac8ec63"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_design.csv",
+      "bytes": 6657,
+      "sha256": "3f8da4d298bed28cd3f925bae5586fd5daafdfa79f4c28516268dc34f946e336"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_influence_groups.csv",
+      "bytes": 4123,
+      "sha256": "c98ed9eb51f70ccbca2cb32a16f175fc1067ae2a0522c0070ccbec45066fda71"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_robust_covariance.csv",
+      "bytes": 1038553,
+      "sha256": "d5dfe06739ac2391369e7ecce2fd818f4b448d4bb60c81f691cd48244c72d8ab"
+    },
+    {
+      "path": "tables/rq2/ols_strict_adjusted_summary.json",
+      "bytes": 1005,
+      "sha256": "3f70440eecff8cf73bcf472c288a4227eb402a65fc6c5ce125079188490e2b78"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_calibration.csv",
+      "bytes": 1331,
+      "sha256": "bb9d3d4aed071555e604d2ac5339f5f0f33c8f0f52aaf2feecfe990507d6508f"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_coefficients.csv",
+      "bytes": 34880,
+      "sha256": "7e1fdc6eb4ea22a147a371aeba6aa09e2400e43c1e4e997e5bae7673cd1b5c9e"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_design.csv",
+      "bytes": 6657,
+      "sha256": "794232f8c0d3736e40d00b2e5fd2483f009256889c1e2f90c4e712b7dcb39dbe"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_influence_groups.csv",
+      "bytes": 4175,
+      "sha256": "fdb9a22fc65e3d1b5a9d6c319b55bc884e50384c63bbd82eb34eef448b50936f"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_robust_covariance.csv",
+      "bytes": 1046297,
+      "sha256": "3301da5a6f4b2b2d7f90340a5bc6484f3073922a261aa5d6ce87ca79c146e176"
+    },
+    {
+      "path": "tables/rq2/ols_tail995_adjusted_summary.json",
+      "bytes": 1009,
+      "sha256": "49fd4f7e040eba5ad1d8e0f8fe622410b0d03998e24f06ea72e4bb029a0fc00f"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_calibration.csv",
+      "bytes": 1310,
+      "sha256": "6ff5389ddeffee969a744b0fa4a3f529d6205197b5ddb2c024bb34517247724d"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_coefficients.csv",
+      "bytes": 818,
+      "sha256": "588b01fbe845bc32a1ee98f854e538bb217aa5707bad6bebf2178ec39d49e22b"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_design.csv",
+      "bytes": 87,
+      "sha256": "9b29466094bacf6318a192aa8c2fbaf3bd925b0689f4f1aae16acedd8bd1be1b"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_influence_groups.csv",
+      "bytes": 4617,
+      "sha256": "fb322a124319b00774f7d99829948878cf3e1c173efb3dff1cf8dee695090c9f"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_redundant_columns.csv",
+      "bytes": 25,
+      "sha256": "dbd9a7c7a05e2bd06797bb07ca03ba6437a09fa9cc336a0d14d831cbb516f76f"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_robust_covariance.csv",
+      "bytes": 750,
+      "sha256": "52a66355cf196a86b512015e60d3f19f88985a6f52d4a624203a9102852baf17"
+    },
+    {
+      "path": "tables/rq2/ols_unadjusted_summary.json",
+      "bytes": 995,
+      "sha256": "58fe292d5a8ccecff4a12cf0eb8a20aa9cde3d952bd7da3ebcfd82602d4ab26e"
+    },
+    {
+      "path": "tables/rq2/original_result_comparison.json",
+      "bytes": 5475,
+      "sha256": "28ca089851d5eab63b444a1cba724735205ced813b95e55e4e2e0f799861aa3c"
+    },
+    {
+      "path": "tables/rq2/pairwise_borough_contrasts.csv",
+      "bytes": 11501,
+      "sha256": "11296bcbae2b257e86eeb61a25f20e2624e30db56edd8d815ce75fc0c74f89c7"
+    },
+    {
+      "path": "tables/rq2/run_log.txt",
+      "bytes": 5859,
+      "sha256": "f86fd3c485849a243058c55b53492c6f729b5e4e4edd28db492478246379d748"
+    },
+    {
+      "path": "tables/rq2/sensitivity_summary.csv",
+      "bytes": 13750,
+      "sha256": "0baea56400c9d950da42169430878259bab2004e130ecfc6757af5b16c53b682"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M0_HC1_covariance.csv",
+      "bytes": 748,
+      "sha256": "5b86aa27b5f2c1838392895b6e07c929439a660cb6696c12cb94d52c2c99a427"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M0_cluster_covariance.csv",
+      "bytes": 745,
+      "sha256": "fa08725515a0ea5432c3404b44df43c7a9961152dc6048bdf90c7393022527c8"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M0_coefficients.csv",
+      "bytes": 1155,
+      "sha256": "ef0762098771a9b66840a2e6854f0e0cdee61a88f0b52e5f99a4efc6d4f6ecca"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M1_HC1_covariance.csv",
+      "bytes": 813778,
+      "sha256": "b585904141193f1679c52dec534cfa584a415d4edf299ed820c0f9cea0bf2ac4"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M1_cluster_covariance.csv",
+      "bytes": 818258,
+      "sha256": "d0e2b18b49431a3963f1c31b68c2f68cdf71dd4d26b4753e03738d183a42e439"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M1_coefficients.csv",
+      "bytes": 36147,
+      "sha256": "cfc5b6d4a2f48bb3500b5ab438ee17022a43f76209ca66de62a8bd5fe333f215"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M2_HC1_covariance.csv",
+      "bytes": 853111,
+      "sha256": "2542efb1338cb18efb6ab3d182e49e03c7a250faebb711fb24510cfd3f6e858a"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M2_cluster_covariance.csv",
+      "bytes": 859206,
+      "sha256": "7d85a05d2e163572d6a1ae933cca5cad16166a475d11a779f7074f5ea1a309ce"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M2_coefficients.csv",
+      "bytes": 37345,
+      "sha256": "17988fb298cbd7869a3a03ce97f71598e9847397f35a6f7ef41f60a07593cac3"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M3_HC1_covariance.csv",
+      "bytes": 1046165,
+      "sha256": "31093098233a1949a293958586857ece9675d75957e752843242ffacf9a97eea"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M3_cluster_covariance.csv",
+      "bytes": 1045566,
+      "sha256": "a3649f13a2abf1665b61ef9f1cc80a8b01ff9cdcbdf050f7845da191a2c20af4"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_M3_coefficients.csv",
+      "bytes": 41414,
+      "sha256": "adfaaf8601ad458f4f9248693d7a37d77bc2be08f5a461c1012a0372063153ea"
+    },
+    {
+      "path": "tables/rq2/sequential/gamma_positive_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M0_HC1_covariance.csv",
+      "bytes": 744,
+      "sha256": "312feee98e82393ba99e3053e644f6d88ff8916c2ac8bc27cc8910390824152e"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M0_cluster_covariance.csv",
+      "bytes": 720,
+      "sha256": "45fc4e9b8c83c589f0959598221144a4d38ba304e6e9949cba00640ecbd5846d"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M0_coefficients.csv",
+      "bytes": 1127,
+      "sha256": "58642e2d5045a01cd462eb9708f87e19653d8e4f4854ea9e50115865ea1140bd"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M1_HC1_covariance.csv",
+      "bytes": 832400,
+      "sha256": "e3b14d3e7d2f5a9b8d60c1c5ef8eb585934c7f15a08e7d0fdc90ea4028544943"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M1_cluster_covariance.csv",
+      "bytes": 790293,
+      "sha256": "f9bd69898b8fd9825e8e874348e7dec2d69e87add3fce622083ef83f673a69f7"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M1_coefficients.csv",
+      "bytes": 36355,
+      "sha256": "52007219b7ea5753a88e5259cbdc5b2700351df677cfe39e33383504f2d92bef"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M2_HC1_covariance.csv",
+      "bytes": 864663,
+      "sha256": "77efea02115fa77401b0fff7c95aac90736aea233b18fed4b5937d4bbef6405e"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M2_cluster_covariance.csv",
+      "bytes": 814577,
+      "sha256": "3d228a50c0eda16666f947189f34d2b1e9026ab00e01ce7ed0af6a08e08c9e13"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M2_coefficients.csv",
+      "bytes": 37377,
+      "sha256": "105354233a90399dbad5d30a303049aa7e7564360059a29424cd7339bd816f4e"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M3_HC1_covariance.csv",
+      "bytes": 1048241,
+      "sha256": "79f37554c113470d78474597162f43fd4e3982d5fa9a19c579894bcd2001ad82"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M3_cluster_covariance.csv",
+      "bytes": 984671,
+      "sha256": "69448d5e212b7276677aa5387f2a18e20b82cc864ac4dcfec1cbbe19246faa64"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_M3_coefficients.csv",
+      "bytes": 41030,
+      "sha256": "b056a1d5c2e2e49de6a788b58f40443463e11bfcc6e0b01013a39fddcd72a836"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_all_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M0_HC1_covariance.csv",
+      "bytes": 746,
+      "sha256": "2b15f3d02cf8ea3c4b252b80a9b3af809cabc91de9c1d07c348286e110f63749"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M0_cluster_covariance.csv",
+      "bytes": 717,
+      "sha256": "a2210d15ed59062d389e179aaab650dba33b34e55e0cf573c6085d0c98ed3c02"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M0_coefficients.csv",
+      "bytes": 1127,
+      "sha256": "eb3efa3d7c201c30d599190b8cca9f6a5247074968984aac7cb3985a57979fa0"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M1_HC1_covariance.csv",
+      "bytes": 823939,
+      "sha256": "d41ef5617547b84aa4b6f2b3d59f4a1c8ab9411572dfda7478e033e1665c54e2"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M1_cluster_covariance.csv",
+      "bytes": 782300,
+      "sha256": "b51df9f7f17a0105470d8857f98c1fda17e6227352878371019cc81acc4c9600"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M1_coefficients.csv",
+      "bytes": 36142,
+      "sha256": "56a89a7de2c720cae04e210527e6105673176a8f50a39ba58cc83dc3b56d52b2"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M2_HC1_covariance.csv",
+      "bytes": 856053,
+      "sha256": "f2dcb1041926eb4b618054d83a6ccbbbdb12d08d7bea0640ffb2d6f87b1bbca7"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M2_cluster_covariance.csv",
+      "bytes": 806699,
+      "sha256": "cc0067bbbc13c4bf402c1a5ef7d6e868196e4816ca73b921877f45c45f953a2c"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M2_coefficients.csv",
+      "bytes": 37126,
+      "sha256": "3b1efa082bd5050f4d1458e46d94e0689a79e15146d3ed869d64086ea2593bfd"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M3_HC1_covariance.csv",
+      "bytes": 1038409,
+      "sha256": "033254bbaf6fff1cdfc8c347c81b2c56b2d11658bbcca76affcac83345e38b29"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M3_cluster_covariance.csv",
+      "bytes": 975827,
+      "sha256": "f7791a3e6db3009864a8aa7932c1e5a69c8e9cfef3e907018ca47acfb69fbcab"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_M3_coefficients.csv",
+      "bytes": 40777,
+      "sha256": "f850691018c4ffe6416014c4a9aa12e7e705486da46dadb032ccb0c1a81a2fb3"
+    },
+    {
+      "path": "tables/rq2/sequential/ols_positive_agency_coding.csv",
+      "bytes": 242,
+      "sha256": "7299314a0e176b41fd377244957c103d20ae851b791da2497edb9a397b9e40bc"
+    },
+    {
+      "path": "tables/rq2/sequential/sequential_block_tests.csv",
+      "bytes": 852,
+      "sha256": "216c45834530e4b652baa828c13d5a60d5b4e7a2aa8fa283835678921df0e610"
+    },
+    {
+      "path": "tables/rq2/sequential/sequential_borough_effects.csv",
+      "bytes": 11249,
+      "sha256": "1f880ffae09cd3bed769c93d540315928ebf39f873faca4c27732e670bcf0549"
+    },
+    {
+      "path": "tables/rq2/sequential/sequential_model_summaries.csv",
+      "bytes": 2489,
+      "sha256": "975ab860482cb9dc6ab6f59241c54265f6bf0eb484bba071b8e04ec1b0473614"
+    },
+    {
+      "path": "tables/rq2/sequential/sequential_verification.json",
+      "bytes": 3420,
+      "sha256": "78e84687fe0a30a629c5b8eaf384378f9cb37b64bc26db382d5ad3d62717fb5f"
+    },
+    {
+      "path": "tables/rq2/sessionInfo.txt",
+      "bytes": 76,
+      "sha256": "693c64a0399412e3051e61666a361cf65a0d3ac29b19b9096e2e1a450caf86a1"
+    },
+    {
+      "path": "tables/rq2/step1_agency_basis_gamma.csv",
+      "bytes": 427,
+      "sha256": "280b937ca98db4db0950617106fa98b17b12dad33450de6daa020fca8f14e082"
+    },
+    {
+      "path": "tables/rq2/step1_agency_basis_ols.csv",
+      "bytes": 428,
+      "sha256": "dc56e2b63154d8edc7ab6cf21d93f1ecc882b5debc7443ac55cd361c317ea291"
+    },
+    {
+      "path": "tables/rq2/step1_audit_summary.json",
+      "bytes": 2054,
+      "sha256": "d2aafe53a78ca29089f4c7b27e08a7b30df1df85b142d200108499f26fbeadd3"
+    },
+    {
+      "path": "tables/rq2/step1_borough_eda_gamma.csv",
+      "bytes": 1109,
+      "sha256": "21107c80dd6cde560984a627b5dfb0e2dbfe71e4d93f9776a0b1ca158bbe0e2c"
+    },
+    {
+      "path": "tables/rq2/step1_borough_eda_ols_audited.csv",
+      "bytes": 1005,
+      "sha256": "87a665f863ffc06ff76fe859b4f0eeb0a24c821e4434b5b1e3865c8b0b6e181f"
+    },
+    {
+      "path": "tables/rq2/step1_borough_eda_rq1.csv",
+      "bytes": 999,
+      "sha256": "6771a3b3574aa68f1081ad1bb813b50310920ee5986a5eca10dbffc89d2711ef"
+    },
+    {
+      "path": "tables/rq2/step1_borough_eda_rq1_supplied.csv",
+      "bytes": 993,
+      "sha256": "b80a63e4ad8e186f93730f94cdbe735d0f42819874ea49be14e00333344306ec"
+    },
+    {
+      "path": "tables/rq2/step1_complaint_agency_pairs_gamma.csv",
+      "bytes": 4396,
+      "sha256": "da93310d63789fa6ef2817ed10b94fedcf5303f47d45ef498ec3ce76e6dbb6cc"
+    },
+    {
+      "path": "tables/rq2/step1_complaint_agency_pairs_ols.csv",
+      "bytes": 4418,
+      "sha256": "93f10a02e66463506b7bb67428ce217d9a989a3db7c8efbedd3071d628039b8c"
+    },
+    {
+      "path": "tables/rq2/step1_complaint_borough_support.csv",
+      "bytes": 32761,
+      "sha256": "0105a78b0f5322d272b65049d369c9a60243c7aa6a75c5a73582074237692adc"
+    },
+    {
+      "path": "tables/rq2/step1_date_anomaly.csv",
+      "bytes": 98,
+      "sha256": "955c5c562474d60a5beb6524708b2289de5bd6aa8698fc59e1d82406fcac8334"
+    },
+    {
+      "path": "tables/rq2/step1_design_columns_gamma.csv",
+      "bytes": 6666,
+      "sha256": "5765ac9fce716771a94bc87f9d9631a4a20f66fcee7240568566c93ceb11f333"
+    },
+    {
+      "path": "tables/rq2/step1_design_columns_ols.csv",
+      "bytes": 6697,
+      "sha256": "108ba97bfdf2a8401d243f4ec99f2360dc978dde3fa20fb9110c5587930c946c"
+    },
+    {
+      "path": "tables/rq2/step1_eda_consistency_checks.csv",
+      "bytes": 3490,
+      "sha256": "7c757d3e12d35317243e9522210792c7c14bd37a5f43dba4e4d2f2a462004505"
+    },
+    {
+      "path": "tables/rq2/step1_levels_agency.csv",
+      "bytes": 171,
+      "sha256": "d39076061cf64540ce785ba2906afde82fc27735d9eef977b0f8bf927033d9a2"
+    },
+    {
+      "path": "tables/rq2/step1_levels_borough.csv",
+      "bytes": 91,
+      "sha256": "ce8a6bca004a63b7d82c435db20364bdd3e444467fd2cb190a7a5d0b8cfecbf6"
+    },
+    {
+      "path": "tables/rq2/step1_levels_complaint_type.csv",
+      "bytes": 4182,
+      "sha256": "7d116a299796b1adabd0dff64a37337113c7e655ee217d038208bd42068107d2"
+    },
+    {
+      "path": "tables/rq2/step1_levels_created_month.csv",
+      "bytes": 178,
+      "sha256": "e17bd1d7eeb8cd8420384fe1908ff034f49169a9226b7ac5a1d754cf337278f9"
+    },
+    {
+      "path": "tables/rq2/step1_levels_created_weekday.csv",
+      "bytes": 124,
+      "sha256": "4ffd9a462525f6e646c1a2c59ac5bff2eb99fe00dfa1488a468fc8e131bdb8b7"
+    },
+    {
+      "path": "tables/rq2/step1_levels_location_type.csv",
+      "bytes": 2931,
+      "sha256": "94b13dfc6994dc6de0346c0620ae1cc292bcc1f8baa68943387980856ca94d6e"
+    },
+    {
+      "path": "tables/rq2/step1_levels_open_data_channel_type.csv",
+      "bytes": 93,
+      "sha256": "398cbff7f87ce95d924f7b45922de7f51636ed8b1312d4ba61b149e3f468011f"
+    },
+    {
+      "path": "tables/rq2/step1_sample_flow.csv",
+      "bytes": 138,
+      "sha256": "763a88ef0f77162c27a72dbef892eca1ab27b6280073e586eab0e50aeb446e21"
+    },
+    {
+      "path": "tables/rq2/step1_sensitivity_sample_sizes.csv",
+      "bytes": 176,
+      "sha256": "a8225df1e4f3469230b9f4da63e70937027e1b91059feb2cde6017112580a84d"
+    },
+    {
+      "path": "tables/rq2/step1_source_missingness.csv",
+      "bytes": 217,
+      "sha256": "19b2c21d3339dc52781df4805f649ad84ffd464a2454a3359514ff1eaf087176"
+    },
+    {
+      "path": "tables/rq2/step1_status_counts.csv",
+      "bytes": 91,
+      "sha256": "2f04df88351c7d5e1e4d4ee402beade6aa9cd31eafd5f070a4429c7da3ffe093"
+    },
+    {
+      "path": "tables/rq2/verification.json",
+      "bytes": 7936,
+      "sha256": "7756578f97d1466fe8d2e325d840fd866d795ee845a628883e6627508d9096d6"
+    },
+    {
+      "path": "figures/rq2/rq2_residual_diagnostics.png",
+      "bytes": 256720,
+      "sha256": "a850d779018790ce3fcaa831c151b12baa9165c0ec3d094b0f2642cc1fe89975"
+    },
+    {
+      "path": "figures/rq2/rq2_same_sample.png",
+      "bytes": 104119,
+      "sha256": "13c654fa8415f6f4ede580a3ea644dca28aa8d06a8704a39cb4555228c105776"
+    }
+  ],
+  "shared_data_included": false,
+  "all_numeric_verifications_passed": true
+}

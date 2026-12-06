@@ -1,0 +1,71 @@
+{
+  "source_csv_md5": "15038f0056e946029471218077dedf81",
+  "source_csv_sha256": "fa9ff86505a2c27e80112fcf539e58aea907857f85e05f32716a5f18a8f06160",
+  "n_rq1": 3158445,
+  "n_ols": 3158444,
+  "n_gamma": 3099672,
+  "zero_durations": 58772,
+  "n_close_after_snapshot": 1,
+  "n_not_status_closed": 20174,
+  "n_missing_location": 377163,
+  "n_location_na_literal": 8070,
+  "n_location_missing_or_na": 385233,
+  "n_eda_checks": 55,
+  "all_eda_checks_pass": true,
+  "max_timestamp_duration_error_days": 5.115907697472721e-13,
+  "iqr_fence_days": 8.306452546296292,
+  "n_above_iqr_fence": 474934,
+  "q995_days": 113.58382129629635,
+  "n_above_q995": 15793,
+  "created_min": "2026-01-01 00:00:00",
+  "created_max": "2026-11-01 01:54:41",
+  "closed_max": "2026-12-14 11:50:00",
+  "nominal_window_end_exclusive": "2026-11-04 17:27:41",
+  "fetch_started_utc": null,
+  "fetch_finished_utc": null,
+  "designs": {
+    "ols": {
+      "complaint_types": 184,
+      "agencies": 15,
+      "observed_pairs": 193,
+      "graph_components": 10,
+      "multi_agency_complaint_types": 9,
+      "naive_type_agency_columns": 198,
+      "type_agency_rank": 189,
+      "retained_agency_indicators": [
+        "DHS",
+        "DOHMH",
+        "DOT",
+        "DSNY",
+        "NYC311-PRD"
+      ],
+      "design_columns": 213,
+      "design_rank": 213,
+      "unique_joint_patterns": 77106,
+      "scaled_gram_smallest_eigenvalue": 0.0027601920072641926
+    },
+    "gamma": {
+      "complaint_types": 183,
+      "agencies": 15,
+      "observed_pairs": 192,
+      "graph_components": 10,
+      "multi_agency_complaint_types": 9,
+      "naive_type_agency_columns": 197,
+      "type_agency_rank": 188,
+      "retained_agency_indicators": [
+        "DHS",
+        "DOHMH",
+        "DOT",
+        "DSNY",
+        "NYC311-PRD"
+      ],
+      "design_columns": 212,
+      "design_rank": 212,
+      "unique_joint_patterns": 76539,
+      "scaled_gram_smallest_eigenvalue": 0.0027608011270769915
+    }
+  },
+  "python_version": "3.12.16",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.3.5"
+}

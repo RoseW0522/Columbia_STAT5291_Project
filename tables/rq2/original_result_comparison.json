@@ -1,0 +1,191 @@
+{
+  "all_passed": true,
+  "note": "Comparison with previously saved RQ2 numerical results; not an additional R execution.",
+  "checks": [
+    {
+      "file": "gamma_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 2.7755575615628914e-14
+    },
+    {
+      "file": "gamma_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 9.840739334521231e-14
+    },
+    {
+      "file": "gamma_adjusted_coefficients.csv",
+      "column": "day_cluster_se",
+      "max_abs_difference": 9.122688715557103e-12
+    },
+    {
+      "file": "gamma_common_types_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 5.551115123125783e-14
+    },
+    {
+      "file": "gamma_common_types_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 7.259470802267742e-14
+    },
+    {
+      "file": "gamma_location_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 2.1760371282653068e-14
+    },
+    {
+      "file": "gamma_location_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 1.1710077352233839e-13
+    },
+    {
+      "file": "gamma_mature_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 1.4099832412739488e-14
+    },
+    {
+      "file": "gamma_mature_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 6.500355809180292e-14
+    },
+    {
+      "file": "gamma_reference_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 7.860379014346108e-14
+    },
+    {
+      "file": "gamma_reference_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 6.890321646579878e-14
+    },
+    {
+      "file": "gamma_strict_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 2.6867397195928788e-14
+    },
+    {
+      "file": "gamma_strict_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 4.1994185906446546e-14
+    },
+    {
+      "file": "gamma_tail995_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 1.176836406102666e-14
+    },
+    {
+      "file": "gamma_tail995_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 1.0449974219284286e-13
+    },
+    {
+      "file": "gamma_unadjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "gamma_unadjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "ols_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 5.4574122998474195e-12
+    },
+    {
+      "file": "ols_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 9.809097978319414e-13
+    },
+    {
+      "file": "ols_adjusted_coefficients.csv",
+      "column": "day_cluster_se",
+      "max_abs_difference": 3.4566891016218904e-11
+    },
+    {
+      "file": "ols_common_types_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 5.789146939605416e-12
+    },
+    {
+      "file": "ols_common_types_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 1.2153056339059276e-12
+    },
+    {
+      "file": "ols_mature_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 8.925749028776409e-12
+    },
+    {
+      "file": "ols_mature_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 7.533973445106312e-13
+    },
+    {
+      "file": "ols_positive_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 7.275957614183426e-12
+    },
+    {
+      "file": "ols_positive_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 8.300998777244217e-13
+    },
+    {
+      "file": "ols_positive_adjusted_coefficients.csv",
+      "column": "day_cluster_se",
+      "max_abs_difference": 6.610351155345029e-11
+    },
+    {
+      "file": "ols_positive_unadjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "ols_positive_unadjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "ols_reference_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 6.509237593377293e-12
+    },
+    {
+      "file": "ols_reference_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 1.708702623837155e-12
+    },
+    {
+      "file": "ols_strict_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 6.366462912410498e-12
+    },
+    {
+      "file": "ols_strict_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 7.236988786019083e-13
+    },
+    {
+      "file": "ols_tail995_adjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 4.533262654149439e-12
+    },
+    {
+      "file": "ols_tail995_adjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 9.087036678678828e-13
+    },
+    {
+      "file": "ols_unadjusted_coefficients.csv",
+      "column": "estimate",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "ols_unadjusted_coefficients.csv",
+      "column": "robust_se",
+      "max_abs_difference": 0.0
+    }
+  ]
+}

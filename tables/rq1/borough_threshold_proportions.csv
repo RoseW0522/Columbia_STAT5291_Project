@@ -1,0 +1,31 @@
+"borough","threshold","threshold_order","proportion"
+"Bronx","Within 1 day",1,0.56501321177664
+"Bronx","Within 3 days",2,0.710588518903485
+"Bronx","Within 7 days",3,0.803703367437667
+"Bronx","Within 14 days",4,0.878825779870512
+"Bronx","Within 30 days",5,0.939847281880455
+"Bronx","Longer than 60 days",6,0.0241490614003231
+"Brooklyn","Within 1 day",1,0.600140876250277
+"Brooklyn","Within 3 days",2,0.719563686127714
+"Brooklyn","Within 7 days",3,0.827718408500875
+"Brooklyn","Within 14 days",4,0.890504940731349
+"Brooklyn","Within 30 days",5,0.942755941958985
+"Brooklyn","Longer than 60 days",6,0.0235253275372819
+"Manhattan","Within 1 day",1,0.579580387902383
+"Manhattan","Within 3 days",2,0.719042405999242
+"Manhattan","Within 7 days",3,0.816246140917842
+"Manhattan","Within 14 days",4,0.873505810985808
+"Manhattan","Within 30 days",5,0.93350479338626
+"Manhattan","Longer than 60 days",6,0.0295547017202356
+"Queens","Within 1 day",1,0.67273674585864
+"Queens","Within 3 days",2,0.782224203014778
+"Queens","Within 7 days",3,0.866327150876799
+"Queens","Within 14 days",4,0.914667286444738
+"Queens","Within 30 days",5,0.951266543732665
+"Queens","Longer than 60 days",6,0.0214538563306754
+"Staten Island","Within 1 day",1,0.588315054536737
+"Staten Island","Within 3 days",2,0.736118602421191
+"Staten Island","Within 7 days",3,0.850286168045068
+"Staten Island","Within 14 days",4,0.916374505573535
+"Staten Island","Within 30 days",5,0.95874535538775
+"Staten Island","Longer than 60 days",6,0.0179416876423349

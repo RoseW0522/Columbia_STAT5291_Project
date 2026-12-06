@@ -1,0 +1,104 @@
+Loaded fixed RQ1 snapshot 3158445
+Prepared analysis and calendar inputs in temporary storage
+{
+  "source_csv_md5": "15038f0056e946029471218077dedf81",
+  "source_csv_sha256": "fa9ff86505a2c27e80112fcf539e58aea907857f85e05f32716a5f18a8f06160",
+  "n_rq1": 3158445,
+  "n_ols": 3158444,
+  "n_gamma": 3099672,
+  "zero_durations": 58772,
+  "n_close_after_snapshot": 1,
+  "n_not_status_closed": 20174,
+  "n_missing_location": 377163,
+  "n_location_na_literal": 8070,
+  "n_location_missing_or_na": 385233,
+  "n_eda_checks": 55,
+  "all_eda_checks_pass": true,
+  "max_timestamp_duration_error_days": 5.115907697472721e-13,
+  "iqr_fence_days": 8.306452546296292,
+  "n_above_iqr_fence": 474934,
+  "q995_days": 113.58382129629635,
+  "n_above_q995": 15793,
+  "created_min": "2026-01-01 00:00:00",
+  "created_max": "2026-11-01 01:54:41",
+  "closed_max": "2026-12-14 11:50:00",
+  "nominal_window_end_exclusive": "2026-11-04 17:27:41",
+  "fetch_started_utc": null,
+  "fetch_finished_utc": null,
+  "designs": {
+    "ols": {
+      "complaint_types": 184,
+      "agencies": 15,
+      "observed_pairs": 193,
+      "graph_components": 10,
+      "multi_agency_complaint_types": 9,
+      "naive_type_agency_columns": 198,
+      "type_agency_rank": 189,
+      "retained_agency_indicators": [
+        "DHS",
+        "DOHMH",
+        "DOT",
+        "DSNY",
+        "NYC311-PRD"
+      ],
+      "design_columns": 213,
+      "design_rank": 213,
+      "unique_joint_patterns": 77106,
+      "scaled_gram_smallest_eigenvalue": 0.0027601920072641926
+    },
+    "gamma": {
+      "complaint_types": 183,
+      "agencies": 15,
+      "observed_pairs": 192,
+      "graph_components": 10,
+      "multi_agency_complaint_types": 9,
+      "naive_type_agency_columns": 197,
+      "type_agency_rank": 188,
+      "retained_agency_indicators": [
+        "DHS",
+        "DOHMH",
+        "DOT",
+        "DSNY",
+        "NYC311-PRD"
+      ],
+      "design_columns": 212,
+      "design_rank": 212,
+      "unique_joint_patterns": 76539,
+      "scaled_gram_smallest_eigenvalue": 0.0027608011270769915
+    }
+  },
+  "python_version": "3.12.16",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.3.5"
+}
+ols_unadjusted N 3158444 p 5 score 7.165880858738263e-14 W 3914.30209698671 iterations 1
+ols_adjusted N 3158444 p 213 score 1.7702207805063086e-13 W 1821.1136076122777 iterations 1
+ols_positive_unadjusted N 3099672 p 5 score 8.759039650154038e-14 W 3892.8141283572713 iterations 1
+ols_positive_adjusted N 3099672 p 212 score 3.5654019301704883e-14 W 1891.1712014948 iterations 1
+gamma_unadjusted N 3099672 p 5 score 8.49670195065267e-11 W 3655.1055216832215 iterations 6
+gamma_adjusted N 3099672 p 212 score 1.534424674953532e-16 W 1940.0820227194426 iterations 7
+ols_reference_adjusted N 3158445 p 213 score 7.530750881334359e-13 W 1821.4214923337 iterations 1
+gamma_reference_adjusted N 3099673 p 212 score 2.366213652872953e-16 W 1941.136366670958 iterations 7
+ols_strict_adjusted N 3138270 p 212 score 4.2203104650989787e-13 W 1854.6706041726616 iterations 1
+gamma_strict_adjusted N 3090122 p 211 score 2.8119797025402947e-16 W 1924.2272657330532 iterations 7
+ols_mature_adjusted N 2866770 p 211 score 2.976714106269805e-13 W 1632.6177933234646 iterations 1
+gamma_mature_adjusted N 2813863 p 210 score 1.5876934720736093e-12 W 1805.436259065356 iterations 6
+ols_tail995_adjusted N 3142652 p 212 score 4.7157868750484876e-14 W 2234.470020451824 iterations 1
+gamma_tail995_adjusted N 3083880 p 211 score 9.58846070276817e-11 W 1852.5640658545208 iterations 6
+gamma_location_adjusted N 3099672 p 350 score 1.2397245450387588e-16 W 2055.0981738386986 iterations 10
+ols_common_types_adjusted N 3157963 p 178 score 1.5977683644675035e-13 W 1822.64993107996 iterations 1
+gamma_common_types_adjusted N 3099235 p 178 score 1.6138918350000684e-16 W 1939.6579240269496 iterations 7
+COMPLETE 17 models
+{"model": "ols_all_M0", "n": 3158444, "p": 5, "solver_difference": 1.4963030814385547e-12, "endpoint_difference": 6.439293542825908e-15, "cluster_F": 80.69385422651641}
+{"model": "ols_all_M1", "n": 3158444, "p": 188, "solver_difference": 1.788513781519896e-12, "endpoint_difference": null, "cluster_F": 65.40618909861875}
+{"model": "ols_all_M2", "n": 3158444, "p": 193, "solver_difference": 1.4733370079511587e-10, "endpoint_difference": null, "cluster_F": 61.09480707717568}
+{"model": "ols_all_M3", "n": 3158444, "p": 213, "solver_difference": 1.1857359538680612e-10, "endpoint_difference": 1.269917504487239e-11, "cluster_F": 70.99168591306129}
+{"model": "ols_positive_M0", "n": 3099672, "p": 5, "solver_difference": 1.0910716774503726e-12, "endpoint_difference": 6.661338147750939e-15, "cluster_F": 82.58586811900136}
+{"model": "ols_positive_M1", "n": 3099672, "p": 187, "solver_difference": 8.141820551088585e-13, "endpoint_difference": null, "cluster_F": 65.20711559241352}
+{"model": "ols_positive_M2", "n": 3099672, "p": 192, "solver_difference": 1.0800960126289283e-10, "endpoint_difference": null, "cluster_F": 60.64736742616473}
+{"model": "ols_positive_M3", "n": 3099672, "p": 212, "solver_difference": 5.615774512079952e-11, "endpoint_difference": 3.496758438359393e-12, "cluster_F": 68.3594788121043}
+{"model": "gamma_positive_M0", "n": 3099672, "p": 5, "solver_difference": 1.6652126899607822e-10, "endpoint_difference": 7.424616477180734e-16, "cluster_F": 109.30254315031776}
+{"model": "gamma_positive_M1", "n": 3099672, "p": 187, "solver_difference": 8.091305403468141e-13, "endpoint_difference": null, "cluster_F": 45.419513456409405}
+{"model": "gamma_positive_M2", "n": 3099672, "p": 192, "solver_difference": 3.0944136142352363e-12, "endpoint_difference": null, "cluster_F": 57.255034243694865}
+{"model": "gamma_positive_M3", "n": 3099672, "p": 212, "solver_difference": 3.9466208079375065e-12, "endpoint_difference": 4.551914400963142e-14, "cluster_F": 58.22749526633563}
+ALL 12 STAGED FITS VERIFIED

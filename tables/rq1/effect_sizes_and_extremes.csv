@@ -1,0 +1,10 @@
+"metric","value"
+"eta_squared",0.00123028843613682
+"omega_squared",0.00122902315759509
+"kruskal_epsilon_squared",0.00515308473814049
+"overall_q1",0.0482638888888889
+"overall_q3",3.35153935185185
+"iqr_upper_fence",8.30645254629629
+"overall_q99_5",113.583821296296
+"n_above_iqr",474934
+"n_above_p995",15793

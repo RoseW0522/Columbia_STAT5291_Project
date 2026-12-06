@@ -1,0 +1,300 @@
+{
+  "all_passed": true,
+  "full_request_estimation": true,
+  "report_checks": [
+    {
+      "check": "ols_all_M0_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M0_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M1_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M1_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M2_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M2_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M3_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_all_M3_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M0_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M0_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M1_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M1_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M2_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M2_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M3_sample_size",
+      "passed": true
+    },
+    {
+      "check": "ols_positive_M3_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M0_sample_size",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M0_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M1_sample_size",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M1_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M2_sample_size",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M2_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M3_sample_size",
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_M3_creation_day_clusters",
+      "passed": true
+    },
+    {
+      "check": "OLS_M0_reported_R_squared",
+      "actual": 0.0012309614582128,
+      "reported": 0.001231,
+      "passed": true
+    },
+    {
+      "check": "OLS_M1_reported_R_squared",
+      "actual": 0.3246238458591889,
+      "reported": 0.324624,
+      "passed": true
+    },
+    {
+      "check": "OLS_M2_reported_R_squared",
+      "actual": 0.3254929418369957,
+      "reported": 0.325493,
+      "passed": true
+    },
+    {
+      "check": "OLS_M3_reported_R_squared",
+      "actual": 0.3371819316065023,
+      "reported": 0.337182,
+      "passed": true
+    },
+    {
+      "check": "ols_all_Brooklyn_reported_effect",
+      "actual": 0.6444190199272514,
+      "reported": 0.644,
+      "passed": true
+    },
+    {
+      "check": "ols_all_Manhattan_reported_effect",
+      "actual": 0.3016031636994253,
+      "reported": 0.302,
+      "passed": true
+    },
+    {
+      "check": "ols_all_Queens_reported_effect",
+      "actual": 0.4780064180156435,
+      "reported": 0.478,
+      "passed": true
+    },
+    {
+      "check": "ols_all_Staten Island_reported_effect",
+      "actual": -0.8019509580343156,
+      "reported": -0.802,
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_Brooklyn_reported_effect",
+      "actual": 1.0318178359783259,
+      "reported": 1.032,
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_Manhattan_reported_effect",
+      "actual": 0.8944351409467745,
+      "reported": 0.894,
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_Queens_reported_effect",
+      "actual": 1.0233404416452854,
+      "reported": 1.023,
+      "passed": true
+    },
+    {
+      "check": "gamma_positive_Staten Island_reported_effect",
+      "actual": 0.8912512083680787,
+      "reported": 0.891,
+      "passed": true
+    }
+  ],
+  "staged_model_verification": {
+    "all_passed": true,
+    "fitted_stage_models": 12,
+    "new_intermediate_fits": 6,
+    "existing_endpoints_reproduced": 6,
+    "common_sample_within_each_series": true,
+    "nested_column_spaces": true,
+    "all_creation_day_clusters": 305,
+    "checks": [
+      {
+        "model": "ols_all_M0",
+        "all_passed": true,
+        "n": 3158444,
+        "rank": 5,
+        "score_error": 7.057198006564248e-14,
+        "independent_solver_difference": 1.4963030814385547e-12,
+        "old_endpoint_difference": 6.439293542825908e-15
+      },
+      {
+        "model": "ols_all_M1",
+        "all_passed": true,
+        "n": 3158444,
+        "rank": 188,
+        "score_error": 7.924972196116131e-14,
+        "independent_solver_difference": 1.788513781519896e-12,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "ols_all_M2",
+        "all_passed": true,
+        "n": 3158444,
+        "rank": 193,
+        "score_error": 9.336046506135589e-14,
+        "independent_solver_difference": 1.4733370079511587e-10,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "ols_all_M3",
+        "all_passed": true,
+        "n": 3158444,
+        "rank": 213,
+        "score_error": 8.971895140429743e-14,
+        "independent_solver_difference": 1.1857359538680612e-10,
+        "old_endpoint_difference": 1.269917504487239e-11
+      },
+      {
+        "model": "ols_positive_M0",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 5,
+        "score_error": 8.450163265740001e-14,
+        "independent_solver_difference": 1.0910716774503726e-12,
+        "old_endpoint_difference": 6.661338147750939e-15
+      },
+      {
+        "model": "ols_positive_M1",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 187,
+        "score_error": 8.524391063330796e-14,
+        "independent_solver_difference": 8.141820551088585e-13,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "ols_positive_M2",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 192,
+        "score_error": 1.0069719040283733e-13,
+        "independent_solver_difference": 1.0800960126289283e-10,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "ols_positive_M3",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 212,
+        "score_error": 8.995118514936359e-14,
+        "independent_solver_difference": 5.615774512079952e-11,
+        "old_endpoint_difference": 3.496758438359393e-12
+      },
+      {
+        "model": "gamma_positive_M0",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 5,
+        "score_error": 8.496688438825929e-11,
+        "independent_solver_difference": 1.6652126899607822e-10,
+        "old_endpoint_difference": 7.424616477180734e-16
+      },
+      {
+        "model": "gamma_positive_M1",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 187,
+        "score_error": 2.4706867126148604e-16,
+        "independent_solver_difference": 8.091305403468141e-13,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "gamma_positive_M2",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 192,
+        "score_error": 3.6507601839377155e-16,
+        "independent_solver_difference": 3.0944136142352363e-12,
+        "old_endpoint_difference": null
+      },
+      {
+        "model": "gamma_positive_M3",
+        "all_passed": true,
+        "n": 3099672,
+        "rank": 212,
+        "score_error": 1.9617725288312856e-16,
+        "independent_solver_difference": 3.9466208079375065e-12,
+        "old_endpoint_difference": 4.551914400963142e-14
+      }
+    ]
+  },
+  "model_counts": {
+    "primary_and_sensitivity_fits": 17,
+    "staged_fits": 12,
+    "unique_specifications": 23
+  },
+  "inference_note": "Primary and staged results use creation-day clustering. Sensitivity joint tests use request-level HC1.",
+  "diagnostic_note": "Models use all eligible requests; only displayed residual plots use 50,000 fixed source-row positions."
+}

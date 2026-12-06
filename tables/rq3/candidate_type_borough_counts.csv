@@ -1,0 +1,26 @@
+complaint_type,borough,N
+Dirty Conditions,Bronx,0
+Dirty Conditions,Brooklyn,0
+Dirty Conditions,Manhattan,0
+Dirty Conditions,Queens,0
+Dirty Conditions,Staten Island,0
+HEAT/HOT WATER,Bronx,72542
+HEAT/HOT WATER,Brooklyn,65988
+HEAT/HOT WATER,Manhattan,54982
+HEAT/HOT WATER,Queens,30013
+HEAT/HOT WATER,Staten Island,2696
+Illegal Parking,Bronx,79487
+Illegal Parking,Brooklyn,208035
+Illegal Parking,Manhattan,61500
+Illegal Parking,Queens,163642
+Illegal Parking,Staten Island,15393
+Noise - Residential,Bronx,85079
+Noise - Residential,Brooklyn,98111
+Noise - Residential,Manhattan,55265
+Noise - Residential,Queens,68677
+Noise - Residential,Staten Island,10031
+Rodent,Bronx,2843
+Rodent,Brooklyn,6506
+Rodent,Manhattan,4553
+Rodent,Queens,3258
+Rodent,Staten Island,586

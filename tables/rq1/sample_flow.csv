@@ -1,0 +1,7 @@
+"step","rows_removed_at_step","n_remaining"
+"Raw fixed-window records",0,3339305
+"After removing missing/unparsable created_date",0,3339305
+"After restricting to closed requests",176919,3162386
+"After removing invalid/missing borough",2715,3159671
+"After removing negative closure time",1224,3158447
+"After removing duplicated unique_key values",2,3158445

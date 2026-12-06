@@ -1,0 +1,131 @@
+{
+  "models": [
+    {
+      "model": "ols_unadjusted",
+      "family": "OLS",
+      "adjusted": false,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "ols_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "ols_positive_unadjusted",
+      "family": "OLS",
+      "adjusted": false,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "ols_positive_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "gamma_unadjusted",
+      "family": "Gamma",
+      "adjusted": false,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "gamma_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "primary",
+      "location": false
+    },
+    {
+      "model": "ols_reference_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "reference",
+      "location": false
+    },
+    {
+      "model": "gamma_reference_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "reference",
+      "location": false
+    },
+    {
+      "model": "ols_strict_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "strict",
+      "location": false
+    },
+    {
+      "model": "gamma_strict_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "strict",
+      "location": false
+    },
+    {
+      "model": "ols_mature_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "mature",
+      "location": false
+    },
+    {
+      "model": "gamma_mature_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "mature",
+      "location": false
+    },
+    {
+      "model": "ols_tail995_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "tail995",
+      "location": false
+    },
+    {
+      "model": "gamma_tail995_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "tail995",
+      "location": false
+    },
+    {
+      "model": "gamma_location_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "primary",
+      "location": true
+    },
+    {
+      "model": "ols_common_types_adjusted",
+      "family": "OLS",
+      "adjusted": true,
+      "sample_rule": "common_types",
+      "location": false
+    },
+    {
+      "model": "gamma_common_types_adjusted",
+      "family": "Gamma",
+      "adjusted": true,
+      "sample_rule": "common_types",
+      "location": false
+    }
+  ],
+  "q995_reference_days": 113.58382129629635,
+  "robust_covariance": "OLS HC1; Gamma observed-Hessian score sandwich with N/(N-p) correction",
+  "calendar_cluster_inference": "Creation-day cluster score sandwich, G/(G-1)*(N-1)/(N-p); t(G-1) CIs and F(4,G-1) joint tests",
+  "estimation": "Exact full-sample sufficient statistics; no fitting sample or weights adjustment",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}

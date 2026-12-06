@@ -1,0 +1,8 @@
+measure,n
+source_closed_rows,3158445
+missing_borough,0
+bad_created_date,0
+bad_closed_date,0
+negative_or_nonfinite_duration,0
+future_closed_date,1
+zero_duration,58772

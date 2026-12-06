@@ -1,0 +1,6 @@
+"test","statistic","df1","df2","p_value","effect_size","effect_size_name"
+"Classical one-way ANOVA",972.644685567122,4,3158440,0,0.00123028843613682,"eta_squared"
+"Levene mean-centered",1718.41912326916,4,3158440,0,NA,NA
+"Brown-Forsythe median-centered",951.921856784313,4,3158440,0,NA,NA
+"Welch ANOVA",977.944489007459,4,797553.960231632,0,NA,NA
+"Kruskal-Wallis",16279.7089603324,4,NA,0,0.00515308473814049,"epsilon_squared"

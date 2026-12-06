@@ -1,0 +1,8 @@
+metric,value
+source_closed_rows,3158445
+valid_after_audit,3158444
+selected_types,Noise - Residential | HEAT/HOT WATER | Illegal Parking | Rodent
+gamma_n,1089187
+logistic_n,1079613
+gamma_day_clusters,305
+common_support_fraction,0.993307787142244
